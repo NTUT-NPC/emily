@@ -3,7 +3,7 @@ WORKDIR /app
 
 ENV PNPM_HOME="/pnpm"
 ENV PATH="$PNPM_HOME:$PATH"
-RUN npm install --global pnpm@12.16.1
+RUN npm install --global pnpm@12.27.0
 
 COPY package.json .
 COPY pnpm-lock.yaml .
