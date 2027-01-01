@@ -190,10 +190,10 @@ importers:
         version: 14.28.1
       drizzle-orm:
         specifier: ^0.45.4
-        version: 0.45.4(postgres@4.2.0)
+        version: 0.45.4(postgres@4.4.0)
       postgres:
         specifier: ^4.0.0
-        version: 4.2.0
+        version: 4.4.0
     devDependencies:
       '@antfu/eslint-config':
         specifier: 10.0.0
@@ -2208,8 +2208,8 @@ packages:
     resolution: {integrity: sha512-LJlKCCAUFKOuZxipUdYw1NzIITEsPcgyOG9LkvRJvuKj/bRzbuRY0ARXvL0pWGpsZvn8jku+LMep2eU0seHp8g==}
     engines: {node: ^10 || ^12 || >=14}
 
-  postgres@4.2.0:
-    resolution: {integrity: sha512-9/HKJPaDuY7bhg97y8aYcTaF9hNAXGu85Fo/TNGnPkVoTGZWLsJNcLmhjv291K4mxC4glRdsfsbV42986JbntQ==}
+  postgres@4.4.0:
+    resolution: {integrity: sha512-OR7jbRWqjJO0XIKDPkNF7la2bG0ANYGYsrdOsU/CuaPmU+ACp8KsUrlrRlXA6BghcImnLswCI3NZABcdguKs6w==}
     engines: {node: '>=18'}
 
   prelude-ls@1.2.1:
@@ -3364,9 +3364,9 @@ snapshots:
       esbuild: 0.25.12
       tsx: 4.23.15
 
-  drizzle-orm@0.45.4(postgres@4.2.0):
+  drizzle-orm@0.45.4(postgres@4.4.0):
     optionalDependencies:
-      postgres: 4.2.0
+      postgres: 4.4.0
 
   electron-to-chromium@1.5.472: {}
 
@@ -4424,7 +4424,7 @@ snapshots:
       picocolors: 1.1.1
       source-map-js: 1.2.2
 
-  postgres@4.2.0: {}
+  postgres@4.4.0: {}
 
   prelude-ls@1.2.1: {}
 
